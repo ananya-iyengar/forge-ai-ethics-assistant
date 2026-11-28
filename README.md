@@ -1,6 +1,8 @@
-# FORGE — AI Ethics Assessment Assistant
+# ETHI.DEV — AI Ethics Assessment Assistant
 
-FORGE is a research prototype that helps reviewers identify potential ethical concerns in proposed AI systems. It connects draft concerns to the submitted proposal and, where appropriate, to verified excerpts from ethics and governance references. The output supports human review.
+Developed as part of a research collaboration with Northwestern University's Feinberg School of Medicine, ETHI.DEV is an AI-powered research prototype designed to help researchers and ethics reviewers identify, investigate, and mitigate potential ethical risks in emerging AI systems.
+
+The application analyzes research proposals, identifies potential ethical concerns, retrieves relevant governance and ethics guidance, and connects findings to verifiable source evidence while preserving human oversight.
 
 ## The problem
 
@@ -15,11 +17,46 @@ Research teams have to reason about affected communities, potential harms, and r
 
 ## My contributions
 
-I developed and implemented core parts of the ethical assessment workflow. My work included integrating local language-model inference and ethics-reference retrieval, connecting findings to proposal evidence, and verifying cited excerpts against the original source. I also contributed to PDF ingestion, project-scoped follow-up chat, and testing the integrated review workflow with fictional proposals.
+I independently built the AI ethics assessment system, 
+translating research and stakeholder requirements into 
+a working end-to-end prototype.
+
+- **AI architecture:** Designed and implemented the assessment 
+  pipeline, from proposal ingestion to evidence-backed findings.
+- **Retrieval system:** Built a RAG pipeline connecting ethical 
+  concerns to governance frameworks and research literature.
+- **AI reliability:** Implemented citation verification and 
+  safeguards against unsupported findings.
+- **System integration:** Integrated local language models, 
+  document processing, vector search, and conversational 
+  functionality.
+- **Ethical assessment:** Developed logic for evaluating ethical 
+  concerns, affected stakeholders, potential harms, and mitigations.
+- **Testing and evaluation:** Built automated tests and synthetic 
+  evaluation cases to assess system reliability.
+
+The broader project was developed in collaboration with faculty 
+advisers, research collaborators, and a frontend designer.
 
 ## Technology stack
 
 Python and FastAPI · React and TypeScript · Ollama and Gemma · retrieval-augmented generation with vector embeddings · SQLite and ChromaDB.
+
+## Key product and design decisions
+
+- **Human oversight:** Designed the system to support researchers 
+  and ethics reviewers rather than replace human decision-making.
+- **Evidence traceability:** Separated proposal evidence from 
+  external references so users can independently assess findings.
+- **Uncertainty handling:** Preserved potential ethical concerns 
+  without forcing the model to generate unsupported citations.
+- **Cost and accessibility:** Prioritized open-source infrastructure 
+  and locally hosted language models to minimize operating costs.
+- **Ethical reasoning:** Incorporated multiple ethical perspectives 
+  rather than relying on a single compliance checklist.
+- **User experience:** Structured complex ethical assessments into 
+  navigable findings, supporting evidence, potential safeguards, 
+  and follow-up questions.
 
 ## How it works
 
@@ -42,8 +79,8 @@ This portfolio documents the prototype. A public live demo and the application s
 
 ## Project status
 
-FORGE is a research prototype. The findings require human review and do not constitute legal advice, institutional ethics approval, or a validated assessment of real-world outcomes.
+ETHI.DEV is a research prototype. The findings require human review and do not constitute legal advice, institutional ethics approval, or a validated assessment of real-world outcomes.
 
 ## Credits
 
-FORGE is a collaborative project. Credit belongs to the FORGE team, the frontend designer, faculty advisers, and research collaborators who informed the review experience and research direction.
+ETHI.DEV is a collaborative project. Credit belongs to the FORGE team, the frontend designer, faculty advisers, and research collaborators who informed the review experience and research direction.

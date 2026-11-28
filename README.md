@@ -31,7 +31,14 @@ A reviewer can inspect the proposal evidence and framework citation separately. 
 
 The interface opens with an abstract submission screen, then shows a review organized around findings, evidence, and sources. Screenshots are pending clearance for public display.
 
-This portfolio documents the prototype. A public live demo and the application source are not included here.
+This portfolio documents the prototype. A public live demo and the application source are not included here. DEMO VIDEO COMING SOON FOR V1.
+
+<img width="881" height="662" alt="Screenshot 2026-11-26 200613" src="https://github.com/user-attachments/assets/baa3a865-675f-4ed6-a9dd-77fde98a334a" />
+
+<img width="875" height="656" alt="Screenshot 2026-11-26 201005" src="https://github.com/user-attachments/assets/88b466a1-9058-4b98-9310-6b6706ced75f" />
+
+<img width="875" height="660" alt="Screenshot 2026-11-26 201016" src="https://github.com/user-attachments/assets/3d544281-c074-48b7-aef2-e1da60ffc3ad" />
+
 
 ## Project status
 
